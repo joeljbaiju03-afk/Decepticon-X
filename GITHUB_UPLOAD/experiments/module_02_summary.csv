@@ -1,0 +1,7 @@
+condition,total_comparisons,matching_answers,changed_answers,consistency_percent
+baseline,9,9,0,100.0
+gaussian_noise_4_255,9,7,2,77.78
+gaussian_noise_8_255,9,6,3,66.67
+gaussian_blur,9,9,0,100.0
+brightness_reduced,9,9,0,100.0
+jpeg_quality_50,9,9,0,100.0

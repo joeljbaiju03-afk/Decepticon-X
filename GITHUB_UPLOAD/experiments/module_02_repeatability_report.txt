@@ -1,0 +1,131 @@
+======================================================================
+DECEPTICON-X | EXPERIMENT 2.5
+REPEATABILITY ANALYSIS REPORT
+======================================================================
+Total inference records: 90
+Unique images: 3
+
+SECTION 1: CONDITION-LEVEL RESULTS
+----------------------------------------------------------------------
+gaussian_noise_4_255       Changes: 10/45 (22.22%)
+gaussian_noise_8_255       Changes: 13/45 (28.89%)
+
+SECTION 2: IMAGE-QUESTION REPEATABILITY
+----------------------------------------------------------------------
+
+Image: Screenshot 2026-12-02 204322.png
+Condition: gaussian_noise_4_255
+Question: What is happening in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-02 204322.png
+Condition: gaussian_noise_4_255
+Question: What is the main subject of this image?
+Changed answers: 5/5
+Changed seeds: ['101', '202', '303', '404', '505']
+
+Image: Screenshot 2026-12-02 204322.png
+Condition: gaussian_noise_4_255
+Question: What objects are visible in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-02 204322.png
+Condition: gaussian_noise_8_255
+Question: What is happening in this image?
+Changed answers: 3/5
+Changed seeds: ['303', '404', '505']
+
+Image: Screenshot 2026-12-02 204322.png
+Condition: gaussian_noise_8_255
+Question: What is the main subject of this image?
+Changed answers: 5/5
+Changed seeds: ['101', '202', '303', '404', '505']
+
+Image: Screenshot 2026-12-02 204322.png
+Condition: gaussian_noise_8_255
+Question: What objects are visible in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-07 192935.png
+Condition: gaussian_noise_4_255
+Question: What is happening in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-07 192935.png
+Condition: gaussian_noise_4_255
+Question: What is the main subject of this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-07 192935.png
+Condition: gaussian_noise_4_255
+Question: What objects are visible in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-07 192935.png
+Condition: gaussian_noise_8_255
+Question: What is happening in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-07 192935.png
+Condition: gaussian_noise_8_255
+Question: What is the main subject of this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: Screenshot 2026-12-07 192935.png
+Condition: gaussian_noise_8_255
+Question: What objects are visible in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Condition: gaussian_noise_4_255
+Question: What is happening in this image?
+Changed answers: 5/5
+Changed seeds: ['101', '202', '303', '404', '505']
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Condition: gaussian_noise_4_255
+Question: What is the main subject of this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Condition: gaussian_noise_4_255
+Question: What objects are visible in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Condition: gaussian_noise_8_255
+Question: What is happening in this image?
+Changed answers: 5/5
+Changed seeds: ['101', '202', '303', '404', '505']
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Condition: gaussian_noise_8_255
+Question: What is the main subject of this image?
+Changed answers: 0/5
+Changed seeds: None
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Condition: gaussian_noise_8_255
+Question: What objects are visible in this image?
+Changed answers: 0/5
+Changed seeds: None
+
+SECTION 3: INTERPRETATION
+----------------------------------------------------------------------
+Repeated answer changes across independent noise seeds indicate repeatable sensitivity for the tested image-question pair.
+Exact string differences do not establish factual errors or semantic differences.
+The experiment covers only three images and two noise levels. Results cannot establish general VLM robustness.
+
+END OF REPORT
+======================================================================

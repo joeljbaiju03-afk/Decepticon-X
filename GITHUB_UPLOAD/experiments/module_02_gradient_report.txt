@@ -1,0 +1,48 @@
+======================================================================
+DECEPTICON-X | EXPERIMENT 2.7
+GRADIENT DIAGNOSTICS ANALYSIS
+======================================================================
+Total records: 9
+Unique images: 3
+
+SECTION 1: IMAGE-LEVEL GRADIENT STATISTICS
+----------------------------------------------------------------------
+
+Image: Screenshot 2026-12-02 204322.png
+Mean absolute gradient: 1.1175009422e-04
+Gradient standard deviation: 7.0035952376e-04
+Maximum absolute gradient: 8.5510253906e-02
+Diagnostic score: 0.31197590
+Question-independent measurements: True
+Mean-gradient ratio to first image: 1.0000x
+
+Image: Screenshot 2026-12-07 192935.png
+Mean absolute gradient: 3.4685592982e-04
+Gradient standard deviation: 2.6892025489e-03
+Maximum absolute gradient: 1.7919921875e-01
+Diagnostic score: 0.31089100
+Question-independent measurements: True
+Mean-gradient ratio to first image: 3.1039x
+
+Image: WIN_20260911_13_19_42_Pro.jpg
+Mean absolute gradient: 6.2132225139e-04
+Gradient standard deviation: 2.9483048711e-03
+Maximum absolute gradient: 2.3632812500e-01
+Diagnostic score: 0.29274875
+Question-independent measurements: True
+Mean-gradient ratio to first image: 5.5599x
+
+SECTION 2: COMPUTATIONAL VALIDATION
+----------------------------------------------------------------------
+Finite gradient records: 9/9
+Available gradient records: 9/9
+
+SECTION 3: SCIENTIFIC LIMITATIONS
+----------------------------------------------------------------------
+The diagnostic score is the mean squared vision-encoder activation.
+The question text is not used in the vision encoder calculation. Identical measurements across questions are therefore expected.
+Gradient magnitude alone does not establish model vulnerability, prediction instability, or factual error.
+Only three images were tested. Larger and more diverse datasets are required for general conclusions.
+
+END OF REPORT
+======================================================================

@@ -1,0 +1,46 @@
+DECEPTICON-X
+MODULE 01: BASELINE VLM INFERENCE
+
+Hardware:
+NVIDIA GeForce RTX 4050 Laptop GPU (6GB)
+
+Python:
+3.12.10
+
+Framework:
+PyTorch + Hugging Face Transformers
+
+Model:
+Salesforce/blip-vqa-base
+
+Precision:
+FP16 on CUDA
+
+TEST RESULTS
+
+Test 1:
+Question: Describe this image in detail.
+Output: man
+
+Test 2:
+Question: What is the man doing?
+Output: posing
+
+Execution:
+Successful
+
+GPU inference:
+Successful
+
+Image input:
+Successful
+
+Text-question input:
+Successful
+
+Status:
+Baseline inference pipeline operational.
+
+Limitations:
+Only preliminary tests performed.
+Accuracy and robustness not yet established.

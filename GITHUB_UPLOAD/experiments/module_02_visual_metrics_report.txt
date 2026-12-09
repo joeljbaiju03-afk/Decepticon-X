@@ -1,0 +1,24 @@
+======================================================================
+DECEPTICON-X | EXPERIMENT 2.3
+QUANTITATIVE VISUAL-DIFFERENCE REPORT
+======================================================================
+Total records: 54
+
+CONDITION-LEVEL METRICS
+----------------------------------------------------------------------
+baseline                   PSNR=     inf dB | SSIM=1.00000 | Changed answers=0/9
+gaussian_noise_4_255       PSNR=  36.476 dB | SSIM=0.83958 | Changed answers=2/9
+gaussian_noise_8_255       PSNR=  30.715 dB | SSIM=0.60183 | Changed answers=3/9
+gaussian_blur              PSNR=  33.944 dB | SSIM=0.98458 | Changed answers=0/9
+brightness_reduced         PSNR=  19.406 dB | SSIM=0.96893 | Changed answers=0/9
+jpeg_quality_50            PSNR=  35.900 dB | SSIM=0.97634 | Changed answers=0/9
+
+INTERPRETATION
+----------------------------------------------------------------------
+Higher PSNR indicates smaller pixel-level differences.
+SSIM closer to 1 indicates greater structural similarity.
+Neither metric establishes whether a VLM answer is correct.
+Results describe this dataset and these specific transformations.
+
+END OF REPORT
+======================================================================

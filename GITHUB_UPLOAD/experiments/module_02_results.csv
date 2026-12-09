@@ -1,0 +1,5 @@
+condition,noise_level,question,answer,image_file
+baseline,0.0,What is the man doing?,posing,C:\Users\joelj\Decepticon-X\experiments\robustness_outputs\baseline.png
+noise_0.00784,0.00784313725490196,What is the man doing?,posing,C:\Users\joelj\Decepticon-X\experiments\robustness_outputs\noise_0.00784.png
+noise_0.01569,0.01568627450980392,What is the man doing?,posing,C:\Users\joelj\Decepticon-X\experiments\robustness_outputs\noise_0.01569.png
+noise_0.03137,0.03137254901960784,What is the man doing?,posing,C:\Users\joelj\Decepticon-X\experiments\robustness_outputs\noise_0.03137.png

@@ -1,0 +1,13 @@
+image,epsilon,clean_prediction,perturbed_prediction,perturbed_confidence,prediction_changed,max_pixel_difference,output_image
+Screenshot 2026-12-02 204322.png,0.00392156862745098,web site,web site,0.9708097577095032,False,0.003921523690223694,experiments\control_outputs\Screenshot 2026-12-02 204322_epsilon_0.003922.png
+Screenshot 2026-12-02 204322.png,0.00784313725490196,web site,web site,0.9353718161582947,False,0.007843084633350372,experiments\control_outputs\Screenshot 2026-12-02 204322_epsilon_0.007843.png
+Screenshot 2026-12-02 204322.png,0.01568627450980392,web site,web site,0.8078795671463013,False,0.01568625122308731,experiments\control_outputs\Screenshot 2026-12-02 204322_epsilon_0.015686.png
+Screenshot 2026-12-02 204322.png,0.03137254901960784,web site,web site,0.24070081114768982,False,0.031372539699077606,experiments\control_outputs\Screenshot 2026-12-02 204322_epsilon_0.031373.png
+Screenshot 2026-12-07 192935.png,0.00392156862745098,web site,web site,0.9478824734687805,False,0.003921568393707275,experiments\control_outputs\Screenshot 2026-12-07 192935_epsilon_0.003922.png
+Screenshot 2026-12-07 192935.png,0.00784313725490196,web site,web site,0.9230560660362244,False,0.00784313678741455,experiments\control_outputs\Screenshot 2026-12-07 192935_epsilon_0.007843.png
+Screenshot 2026-12-07 192935.png,0.01568627450980392,web site,web site,0.8452831506729126,False,0.01568615436553955,experiments\control_outputs\Screenshot 2026-12-07 192935_epsilon_0.015686.png
+Screenshot 2026-12-07 192935.png,0.03137254901960784,web site,web site,0.6289117932319641,False,0.031372472643852234,experiments\control_outputs\Screenshot 2026-12-07 192935_epsilon_0.031373.png
+WIN_20260911_13_19_42_Pro.jpg,0.00392156862745098,jersey,jersey,0.14693860709667206,False,0.003921568393707275,experiments\control_outputs\WIN_20260911_13_19_42_Pro_epsilon_0.003922.png
+WIN_20260911_13_19_42_Pro.jpg,0.00784313725490196,jersey,jersey,0.17123614251613617,False,0.007842972874641418,experiments\control_outputs\WIN_20260911_13_19_42_Pro_epsilon_0.007843.png
+WIN_20260911_13_19_42_Pro.jpg,0.01568627450980392,jersey,jersey,0.15048271417617798,False,0.015686169266700745,experiments\control_outputs\WIN_20260911_13_19_42_Pro_epsilon_0.015686.png
+WIN_20260911_13_19_42_Pro.jpg,0.03137254901960784,jersey,jersey,0.08739202469587326,False,0.031372129917144775,experiments\control_outputs\WIN_20260911_13_19_42_Pro_epsilon_0.031373.png

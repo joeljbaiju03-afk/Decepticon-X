@@ -1,0 +1,55 @@
+image,condition,question,psnr_db,ssim,matches_baseline,baseline_answer,observed_answer
+Screenshot 2026-12-02 204322.png,baseline,What is the main subject of this image?,inf,1.0,True,word,word
+Screenshot 2026-12-02 204322.png,baseline,What is happening in this image?,inf,1.0,True,big storm,big storm
+Screenshot 2026-12-02 204322.png,baseline,What objects are visible in this image?,inf,1.0,True,computer,computer
+Screenshot 2026-12-02 204322.png,gaussian_noise_4_255,What is the main subject of this image?,36.02114223390731,0.8346936106681824,False,word,computer screen
+Screenshot 2026-12-02 204322.png,gaussian_noise_4_255,What is happening in this image?,36.02114223390731,0.8346936106681824,True,big storm,big storm
+Screenshot 2026-12-02 204322.png,gaussian_noise_4_255,What objects are visible in this image?,36.02114223390731,0.8346936106681824,True,computer,computer
+Screenshot 2026-12-02 204322.png,gaussian_noise_8_255,What is the main subject of this image?,30.132269394468445,0.59234619140625,False,word,computer screen
+Screenshot 2026-12-02 204322.png,gaussian_noise_8_255,What is happening in this image?,30.132269394468445,0.59234619140625,False,big storm,computer is running
+Screenshot 2026-12-02 204322.png,gaussian_noise_8_255,What objects are visible in this image?,30.132269394468445,0.59234619140625,True,computer,computer
+Screenshot 2026-12-02 204322.png,gaussian_blur,What is the main subject of this image?,28.020277738577356,0.9715847373008728,True,word,word
+Screenshot 2026-12-02 204322.png,gaussian_blur,What is happening in this image?,28.020277738577356,0.9715847373008728,True,big storm,big storm
+Screenshot 2026-12-02 204322.png,gaussian_blur,What objects are visible in this image?,28.020277738577356,0.9715847373008728,True,computer,computer
+Screenshot 2026-12-02 204322.png,brightness_reduced,What is the main subject of this image?,26.163259641955268,0.9669111371040344,True,word,word
+Screenshot 2026-12-02 204322.png,brightness_reduced,What is happening in this image?,26.163259641955268,0.9669111371040344,True,big storm,big storm
+Screenshot 2026-12-02 204322.png,brightness_reduced,What objects are visible in this image?,26.163259641955268,0.9669111371040344,True,computer,computer
+Screenshot 2026-12-02 204322.png,jpeg_quality_50,What is the main subject of this image?,30.453403377482356,0.9560199975967407,True,word,word
+Screenshot 2026-12-02 204322.png,jpeg_quality_50,What is happening in this image?,30.453403377482356,0.9560199975967407,True,big storm,big storm
+Screenshot 2026-12-02 204322.png,jpeg_quality_50,What objects are visible in this image?,30.453403377482356,0.9560199975967407,True,computer,computer
+Screenshot 2026-12-07 192935.png,baseline,What is the main subject of this image?,inf,1.0,True,goal,goal
+Screenshot 2026-12-07 192935.png,baseline,What is happening in this image?,inf,1.0,True,website,website
+Screenshot 2026-12-07 192935.png,baseline,What objects are visible in this image?,inf,1.0,True,computer,computer
+Screenshot 2026-12-07 192935.png,gaussian_noise_4_255,What is the main subject of this image?,37.40970539009712,0.8810015916824341,True,goal,goal
+Screenshot 2026-12-07 192935.png,gaussian_noise_4_255,What is happening in this image?,37.40970539009712,0.8810015916824341,True,website,website
+Screenshot 2026-12-07 192935.png,gaussian_noise_4_255,What objects are visible in this image?,37.40970539009712,0.8810015916824341,True,computer,computer
+Screenshot 2026-12-07 192935.png,gaussian_noise_8_255,What is the main subject of this image?,31.8650611282018,0.6921306252479553,True,goal,goal
+Screenshot 2026-12-07 192935.png,gaussian_noise_8_255,What is happening in this image?,31.8650611282018,0.6921306252479553,True,website,website
+Screenshot 2026-12-07 192935.png,gaussian_noise_8_255,What objects are visible in this image?,31.8650611282018,0.6921306252479553,True,computer,computer
+Screenshot 2026-12-07 192935.png,gaussian_blur,What is the main subject of this image?,28.791278246170968,0.9839785099029541,True,goal,goal
+Screenshot 2026-12-07 192935.png,gaussian_blur,What is happening in this image?,28.791278246170968,0.9839785099029541,True,website,website
+Screenshot 2026-12-07 192935.png,gaussian_blur,What objects are visible in this image?,28.791278246170968,0.9839785099029541,True,computer,computer
+Screenshot 2026-12-07 192935.png,brightness_reduced,What is the main subject of this image?,16.554865548385422,0.9662421345710754,True,goal,goal
+Screenshot 2026-12-07 192935.png,brightness_reduced,What is happening in this image?,16.554865548385422,0.9662421345710754,True,website,website
+Screenshot 2026-12-07 192935.png,brightness_reduced,What objects are visible in this image?,16.554865548385422,0.9662421345710754,True,computer,computer
+Screenshot 2026-12-07 192935.png,jpeg_quality_50,What is the main subject of this image?,34.37286335955711,0.9827386736869812,True,goal,goal
+Screenshot 2026-12-07 192935.png,jpeg_quality_50,What is happening in this image?,34.37286335955711,0.9827386736869812,True,website,website
+Screenshot 2026-12-07 192935.png,jpeg_quality_50,What objects are visible in this image?,34.37286335955711,0.9827386736869812,True,computer,computer
+WIN_20260911_13_19_42_Pro.jpg,baseline,What is the main subject of this image?,inf,1.0,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,baseline,What is happening in this image?,inf,1.0,True,man is standing,man is standing
+WIN_20260911_13_19_42_Pro.jpg,baseline,What objects are visible in this image?,inf,1.0,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,gaussian_noise_4_255,What is the main subject of this image?,35.997918819942626,0.8030349612236023,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,gaussian_noise_4_255,What is happening in this image?,35.997918819942626,0.8030349612236023,False,man is standing,man is posing for picture
+WIN_20260911_13_19_42_Pro.jpg,gaussian_noise_4_255,What objects are visible in this image?,35.997918819942626,0.8030349612236023,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,gaussian_noise_8_255,What is the main subject of this image?,30.147475485524197,0.5210059881210327,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,gaussian_noise_8_255,What is happening in this image?,30.147475485524197,0.5210059881210327,False,man is standing,man is posing
+WIN_20260911_13_19_42_Pro.jpg,gaussian_noise_8_255,What objects are visible in this image?,30.147475485524197,0.5210059881210327,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,gaussian_blur,What is the main subject of this image?,45.01898706053204,0.9981732964515686,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,gaussian_blur,What is happening in this image?,45.01898706053204,0.9981732964515686,True,man is standing,man is standing
+WIN_20260911_13_19_42_Pro.jpg,gaussian_blur,What objects are visible in this image?,45.01898706053204,0.9981732964515686,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,brightness_reduced,What is the main subject of this image?,15.500082418069102,0.9736443758010864,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,brightness_reduced,What is happening in this image?,15.500082418069102,0.9736443758010864,True,man is standing,man is standing
+WIN_20260911_13_19_42_Pro.jpg,brightness_reduced,What objects are visible in this image?,15.500082418069102,0.9736443758010864,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,jpeg_quality_50,What is the main subject of this image?,42.87224930523852,0.9902677536010742,True,man,man
+WIN_20260911_13_19_42_Pro.jpg,jpeg_quality_50,What is happening in this image?,42.87224930523852,0.9902677536010742,True,man is standing,man is standing
+WIN_20260911_13_19_42_Pro.jpg,jpeg_quality_50,What objects are visible in this image?,42.87224930523852,0.9902677536010742,True,man,man
