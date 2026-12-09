@@ -1,0 +1,16 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+
+# Deep learning data & checkpoint artifacts
+*.npz
+*.csv
+*.png
+!examples/benchmark_images/
+
+# IDE configuration files
+.vscode/
+.idea/
