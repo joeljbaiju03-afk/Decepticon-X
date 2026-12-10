@@ -1,0 +1,10 @@
+Image_Filename,Configuration,Layer_11_JSD,Latency_ms,Generated_Answer
+Screenshot 2026-12-02 204322.png,Clean Baseline,0.0000000000,557.1594,website
+Screenshot 2026-12-02 204322.png,Perturbed (No Defense),0.1091911495,96.4849,website
+Screenshot 2026-12-02 204322.png,Perturbed (With Layer-11 Defense),0.1057824790,97.8150,website
+Screenshot 2026-12-07 192935.png,Clean Baseline,0.0000000000,98.0508,website
+Screenshot 2026-12-07 192935.png,Perturbed (No Defense),0.1458217353,107.2388,website
+Screenshot 2026-12-07 192935.png,Perturbed (With Layer-11 Defense),0.1425201893,85.4151,website
+WIN_20260911_13_19_42_Pro.jpg,Clean Baseline,0.0000000000,74.2106,man
+WIN_20260911_13_19_42_Pro.jpg,Perturbed (No Defense),0.2783678472,83.9796,man
+WIN_20260911_13_19_42_Pro.jpg,Perturbed (With Layer-11 Defense),0.2644113004,73.0116,man
