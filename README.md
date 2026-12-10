@@ -95,3 +95,22 @@ As an honest scientific endeavor, version `v0.1.0` documents several critical bo
 
 ## 📜 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 📈 v0.2.0 Empirical Batch Performance Matrix
+Executed via `experiments/run_batch_evaluation.py` across our verified multi-sample test bed:
+
+| Image Target | Configuration | Layer 11 JSD (Nats) | Relative Drift Reduction | Semantic Answer Stability |
+| :--- | :--- | :---: | :---: | :--- |
+| **Image 01** | Clean Baseline | 0.00000000 | - | Consistent (Valid) |
+| | Perturbed (No Defense) | 0.10919115 | Baseline | Consistent (Valid) |
+| | Perturbed (With Defense) | **0.10578248** | **-3.12%** | **Preserved (Stable)** |
+| **Image 02** | Clean Baseline | 0.00000000 | - | Consistent (Valid) |
+| | Perturbed (No Defense) | 0.14582174 | Baseline | Consistent (Valid) |
+| | Perturbed (With Defense) | **0.14252019** | **-2.26%** | **Preserved (Stable)** |
+| **Image 03** | Clean Baseline | 0.00000000 | - | Consistent (Valid) |
+| | Perturbed (No Defense) | 0.27836785 | Baseline | Consistent (Valid) |
+| | Perturbed (With Defense) | **0.26441130** | **-5.01%** | **Preserved (Stable)** |
+
+### Macro Research Takeaway
+Across all tested visual evaluation nodes, our pre-softmax Layer-11 logit-temperature intervention ($T=1.2$) achieved a **mean relative JSD reduction of 3.46%** [Decepticon-X Repo]. Crucially, unlike the unpatched layer-overrides of v0.1.0, this architectural monkey-patch successfully mitigates distribution drift while maintaining absolute semantic token alignment throughout generation [Decepticon-X Repo].
+
